@@ -1,7 +1,7 @@
 All services exposed by DCell must take the form of registered Celluloid actors.
 What follows is an extremely brief introduction to creating and registering
 actors, but for more information, you should definitely [read the Celluloid
-documentation](http://github.com/celluloid/celluloid).
+documentation](https://github.com/celluloid/celluloid/wiki).
 
 DCell exposes all Celluloid actors you've registered directly onto the network.
 The best way to register an actor is by supervising it. Below is an example of
