@@ -39,7 +39,7 @@ Celluloid::Actor#[]:
 This same actor is now available using the DCell::Node#[] syntax:
 
 ```ruby
->> node = DCell.me
+>> node = DCell::Node["cryptosphere.local"]
  => #<DCell::Node[cryptosphere.local] @addr="tcp://127.0.0.1:1870">
 >> node[:time_server].time
  => "The time is: 2011-11-10 20:28:27 -0800"
