@@ -1,5 +1,5 @@
 Frequently Asked Questions
 ==========================
 
-## Q: Do I need Zookeeper?
-A: [[No|Prerequisites]]
+## Q: Do I need Zookeeper, Redis, etc.?
+A: [[No, a distributed gossip protocol is available|Prerequisites]]
