@@ -35,7 +35,7 @@ location of the registry server. This can be done through the "registry"
 configuration key:
 
 ```ruby
-DCell.start :id => "node24", :addr => "tcp://127.0.0.1:2042",
+DCell.start :id => "node42", :addr => "tcp://127.0.0.1:2042",
   :registry => {
     :adapter => 'redis',
     :host    => 'mycluster.example.org',
