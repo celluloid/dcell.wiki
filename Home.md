@@ -2,3 +2,4 @@
 * [[Prerequisites]]: Installing 0MQ and choosing a registry
 * [[Configuration]]: Creating a node and joining a cluster
 * [[Usage]]: Basic usage of DCell nodes and registries
+* [[Registering Actors]]: Making actors available to other nodes on the network
