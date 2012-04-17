@@ -10,9 +10,9 @@ DCell keeps the state of all global configuration data in a service it calls the
   which does not require any external dependencies. This adapter distributes data lazily to all
   connected nodes, using version vectors to determine update ordering.
   Please note this algorithm uses a naive sibling resolution system where 
-  one update is arbitrarily dropped (similar to 'last writer wins'). Furthermore, this may
-  not be a good choice if you have many nodes or a lot of global data, since each
-  piece of data has a version vector (which contains a version for every peer node)
+  one update is arbitrarily dropped. Furthermore, this may not be a good choice if 
+  you have many nodes or a lot of global data, since each piece of data has a version vector
+  (which contains a version for every peer node)
   at every node. **This adapter is experimental, please consider Zookeeper for production**.
 
 * **Zookeeper**: high-performance coordination service for distributed
