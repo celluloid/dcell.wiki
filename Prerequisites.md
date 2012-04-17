@@ -31,7 +31,7 @@ DCell keeps the state of all global configuration data in a service it calls the
   are two rows, "nodes" and "globals" each with one column per entry.
 
 * **[Moneta](https://github.com/wycats/moneta)**: an abstraction across
-  various key value stores.
+  various key/value stores.
 
 You may pick any of these services to use as DCell's registry. The
 default is the gossip protocol.
