@@ -13,7 +13,7 @@ DCell keeps the state of all global configuration data in a service it calls the
   one update is arbitrarily dropped (similar to last writer wins). Furthermore, this may
   not be a good choice if you have many nodes or a lot of global data, since each
   piece of data has a version vector (which contains a version for every peer node)
-  at every node. **This adapter is experimental, please consider Zookeeper for production **.
+  at every node. **This adapter is experimental, please consider Zookeeper for production**.
 
 * **Zookeeper**: high-performance coordination service for distributed
   applications. It exposes common services such as naming, configuration
