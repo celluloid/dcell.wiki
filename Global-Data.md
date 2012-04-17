@@ -1,6 +1,3 @@
-Globals
--------
-
 DCell provides a globally accessible directory of any Ruby object you wish to store. Global data can be used to transfer any data you wish between nodes, including handles to actors. This lets you globally register an actor such that it's accessible from every node without first having to locate the node it's on:
 
 ```ruby
