@@ -9,11 +9,11 @@ DCell keeps the state of all global configuration data in a service it calls the
 * **Gossip** (default): node connection info is tracked via a native gossip protocol
   which does not require any external dependencies. This adapter distributes data lazily to all
   connected nodes. It uses version vectors to determine update ordering.
-  Be forewarned: when updates are found to be concurrent, one is arbitrarily
-  dropped. Furthermore, this may not be a good choice if you have many nodes
-  or a lot of global data, since each piece of data has a version vector
-  (which contains a version for every peer node) at every node. **This adapter
-  is experimental**.
+  Be forewarned: when updates are found to be concurrent, a naive sibling resolution
+  system is employed where one update is arbitrarily dropped. Furthermore, this may
+  not be a good choice if you have many nodes or a lot of global data, since each
+  piece of data has a version vector (which contains a version for every peer node)
+  at every node. **This adapter is experimental, please consider Zookeeper for production **.
 
 * **Zookeeper**: high-performance coordination service for distributed
   applications. It exposes common services such as naming, configuration
