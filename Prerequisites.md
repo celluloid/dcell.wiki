@@ -6,7 +6,7 @@ DCell keeps the state of all global configuration data
 in a service it calls the "registry". DCell supports any of the following for
 use as registries:
 
-* **Gossip**: node connection info is tracked via a native gossip protocol.
+* **Gossip** (default): node connection info is tracked via a native gossip protocol.
   This adapter uses the same protocol to distribute data lazily to all
   connected nodes. It uses version vectors to determine update ordering.
   Be forewarned: when updates are found to be concurrent, one is arbitrarily
