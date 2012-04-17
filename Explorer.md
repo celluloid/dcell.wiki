@@ -3,6 +3,8 @@
 DCell Explorer is an easy-to-use web interface for browsing DCell clusters. To launch DCell Explorer, run the following:
 
 ```ruby
+require 'dcell/explorer'
+
 DCell::Explorer.new("127.0.0.1", 8000)
 ```
 
