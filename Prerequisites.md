@@ -18,11 +18,9 @@ use as registries:
 * **Redis**: a persistent data structures server. It's simple and easy to use
   for development and prototyping, but lacks a good distribution story.
 
-* **Zookeeper**: Zookeeper is a high-performance coordination service for
-  distributed applications. It exposes common services such as naming,
-  configuration management, synchronization, and group management.
-  Unfortunately, it has slightly more annoying client-side dependencies and is
-  more difficult to deploy than Redis.
+* **Zookeeper**: high-performance coordination service for distributed
+  applications. It exposes common services such as naming, configuration
+  management, synchronization, and group management.
 
 * **Cassandra**: a distributed database with no single points of
   failure and can store huge amounts of data. Setup requires creating a
@@ -31,7 +29,7 @@ use as registries:
   are two rows, "nodes" and "globals" each with one column per entry.
 
 You may pick any of these services to use as DCell's registry. The
-default is Redis.
+default is the gossip protocol.
 
 To install a local copy of Redis on OS X with Homebrew, run:
 
