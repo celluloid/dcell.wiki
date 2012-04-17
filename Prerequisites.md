@@ -38,9 +38,6 @@ To install a local copy of Redis on OS X with Homebrew, run:
 To install a local copy Zookeeper for testing purposes, run:
 
     rake zookeeper:install
-
-and to start it run:
-
     rake zookeeper:start
 
 To install a local copy Apache Cassandra for testing purposes, run:
