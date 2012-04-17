@@ -15,12 +15,12 @@ use as registries:
   (which contains a version for every peer node) at every node. **This adapter
   is experimental**.
 
-* **Redis**: a persistent data structures server. It's simple and easy to use
-  for development and prototyping, but lacks a good distribution story.
-
 * **Zookeeper**: high-performance coordination service for distributed
   applications. It exposes common services such as naming, configuration
   management, synchronization, and group management.
+
+* **Redis**: a persistent data structures server. It's simple and easy to use
+  for development and prototyping, but lacks a good distribution story.
 
 * **Cassandra**: a distributed database with no single points of
   failure and can store huge amounts of data. Setup requires creating a
