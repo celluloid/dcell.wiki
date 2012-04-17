@@ -36,7 +36,7 @@ Celluloid::Actor#[]:
  => "The time is: 2011-11-10 20:17:48 -0800"
 ```
 
-This same actor is now available using the DCell::Node#[] syntax:
+This same actor is now available using the DCell::Node#[] syntax. This example assumes our local node (i.e. DCell.id) is "cryptosphere.local":
 
 ```ruby
 >> node = DCell::Node["cryptosphere.local"]
