@@ -1,13 +1,13 @@
-DCell requires 0MQ. On OS X, this is available through Homebrew by running:
+DCell requires [0MQ](http://www.zeromq.org/), and uses the [ffi-rzmq](https://github.com/chuckremes/ffi-rzmq) gem to bind to it.
+
+On OS X, the 0MQ native libraries are available through Homebrew by running:
 
     brew install zeromq
 
-DCell keeps the state of all global configuration data
-in a service it calls the "registry". DCell supports any of the following for
-use as registries:
+DCell keeps the state of all global configuration data in a service it calls the "registry". DCell supports any of the following for use as registries:
 
-* **Gossip** (default): node connection info is tracked via a native gossip protocol.
-  This adapter uses the same protocol to distribute data lazily to all
+* **Gossip** (default): node connection info is tracked via a native gossip protocol
+  which does not require any external dependencies. This adapter distributes data lazily to all
   connected nodes. It uses version vectors to determine update ordering.
   Be forewarned: when updates are found to be concurrent, one is arbitrarily
   dropped. Furthermore, this may not be a good choice if you have many nodes
