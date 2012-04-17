@@ -1,5 +1,5 @@
 Frequently Asked Questions
 ==========================
 
-## Do I need Zookeeper?
-[[No|Prerequisites]]
+## Q: Do I need Zookeeper?
+A: [[No|Prerequisites]]
