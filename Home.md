@@ -4,4 +4,5 @@
 * [[Usage]]: Basic usage of DCell nodes and registries
 * [[Registering Actors]]: Making actors available to other nodes on the network
 * [[Global Data]]: Store configuration data and register actors globally
+* [[Explorer]]: Using DCell's web interface
 * [[Comparison to DRb]]: The advantages of DCell's asynchronous model
