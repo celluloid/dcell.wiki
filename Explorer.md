@@ -1,4 +1,4 @@
-***NOTE: Not to be confused with Microsoft Internet Explorer ಠ_ಠ***
+### NOTE: Not to be confused with Microsoft Internet Explorer ಠ_ಠ
 
 DCell Explorer is an easy-to-use web interface for browsing DCell clusters. To launch DCell Explorer, run the following:
 
