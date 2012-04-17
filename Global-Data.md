@@ -7,5 +7,6 @@ DCell provides a globally accessible directory of any Ruby object you wish to st
  => #<Celluloid::Actor(DCell::Server:0xf2e) @addr="tcp://127.0.0.1:7777">
 >> DCell::Global[:sweet_server]
  => #<Celluloid::Actor(DCell::Server:0xf2e) @addr="tcp://127.0.0.1:7777">
+```
 
 DCell::Global is not intended for a write-heavy load, such as storing values that exist over a single HTTP request lifecycle. It's intended for values that are intended to be largely persistent, short of configuration changes or hardware failures. If you're looking for a write-heavy store for fleeting data, you might want to look into one of those database things.
