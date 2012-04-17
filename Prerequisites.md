@@ -19,7 +19,7 @@ use as registries:
   applications. It exposes common services such as naming, configuration
   management, synchronization, and group management. DCell uses it as a
   global node directory server and for storing global configuration data
-  and actor addresses.
+  including actor addresses.
 
 * **Redis**: a persistent data structures server. It's simple and easy to use
   for development and prototyping, but lacks a good distribution story.
