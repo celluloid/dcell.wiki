@@ -4,7 +4,7 @@ a new system? DRb has one major drawback: it's inherently synchronous. The
 only thing you can do to an object is to make a method call, which sends a
 remote object a message, executes the method, and returns a response.
 
-Under the covers, DCell uses an asynchronous message protocol. Asynchronous messaging allows many more modes of messaging than the standard reqeust/response pattern afforded by DRb, including:
+Under the covers, DCell uses an asynchronous message protocol. Asynchronous messaging allows many more modes of messaging than the standard request/response pattern afforded by DRb, including:
 
 * **Broadcast**: Send a message to many actors without waiting for a response
 * **Publish/Subscribe**: Actors register interest in a topic, and other actors publish to all interested subscribers
