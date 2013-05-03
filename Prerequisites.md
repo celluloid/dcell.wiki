@@ -25,7 +25,7 @@ DCell keeps the state of all global configuration data in a service it calls the
   various key/value stores.
 
 You may pick any of these services to use as DCell's registry. The
-default is the gossip protocol.
+default is a local redis instance.
 
 To install a local copy of Redis on OS X with Homebrew, run:
 
