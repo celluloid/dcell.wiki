@@ -1,3 +1,4 @@
+[Introducing DCell: actor-based distributed objects for Ruby](http://www.unlimitednovelty.com/2012/04/introducing-dcell-actor-based.html)
 * [[Frequently Asked Questions]]: a hopefully up-to-date list of common questions
 * [[Prerequisites]]: Installing 0MQ and choosing a registry
 * [[Configuration]]: Creating a node and joining a cluster
