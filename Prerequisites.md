@@ -21,7 +21,7 @@ DCell keeps the state of all global configuration data in a service it calls the
   Cassandra backend defaults to a keyspace/CF both named "dcell". There
   are two rows, "nodes" and "globals" each with one column per entry.
 
-* **[Moneta](https://github.com/wycats/moneta)**: an abstraction across
+* **[Moneta](https://github.com/minad/moneta)**: an abstraction across
   various key/value stores.
 
 You may pick any of these services to use as DCell's registry. The
