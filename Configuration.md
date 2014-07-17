@@ -43,9 +43,11 @@ DCell.start :id => "node42", :addr => "tcp://127.0.0.1:2042",
   }
 ```
 
-When configuring DCell to use Redis, use the following options:
+When configuring DCell to use a specific registry, use the following options:
 
 - **adapter**: "gossip" (*optional, alternatively "redis", "zk", "moneta", or "cassandra"*)
 - **host**: hostname or IP address of the Redis server (*optional, default localhost*)
 - **port**: port of the Redis server (*optional, default 6379*)
 - **password**: password to the Redis server (*optional*)
+- **server**: %{host}:%{port} location of the zookeeper server (zookeeper only)
+- **servers**: Array of %{host}:%{port} locations of the zookeeper servers (zookeeper only)
