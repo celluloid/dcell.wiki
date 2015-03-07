@@ -21,22 +21,9 @@ DCell keeps the state of all global configuration data in a service it calls the
   Cassandra backend defaults to a keyspace/CF both named "dcell". There
   are two rows, "nodes" and "globals" each with one column per entry.
 
-* **[Moneta](https://github.com/minad/moneta)**: an abstraction across
-  various key/value stores.
-
 You may pick any of these services to use as DCell's registry. The
 default is a local redis instance.
 
 To install a local copy of Redis on OS X with Homebrew, run:
 
     brew install redis
-
-To install a local copy Zookeeper for testing purposes, run:
-
-    rake zookeeper:install
-    rake zookeeper:start
-
-To install a local copy Apache Cassandra for testing purposes, run:
-
-    rake cassandra:install
-    rake cassandra:start
