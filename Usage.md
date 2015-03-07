@@ -48,3 +48,12 @@ You can also find all available services on a node with DCell::Node#all:
 >> node.all
  => [:node_manager, :dcell_server, :info]
 ```
+
+It's possible to get a list of actors from all nodes by their names:
+
+```ruby
+workers = DCell[:worker]
+id = SecureRandom.uuid
+workers.each { |w| w.async.work(id) }
+itchies.reduce(0) {|sum, worker| sum + worker.res(id) }
+```
