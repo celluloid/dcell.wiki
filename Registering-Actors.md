@@ -44,3 +44,5 @@ This same actor is now available using the DCell::Node#[] syntax. This example a
 >> node[:time_server].time
  => "The time is: 2011-11-10 20:28:27 -0800"
 ```
+
+The actor might be also obtained using DCell#[] syntax. In this case a list of actors from all available nodes is generated.
