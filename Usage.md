@@ -55,5 +55,5 @@ It's possible to get a list of actors from all nodes by their names:
 workers = DCell[:worker]
 id = SecureRandom.uuid
 workers.each { |w| w.async.work(id) }
-itchies.reduce(0) {|sum, worker| sum + worker.res(id) }
+workers.reduce(0) {|sum, worker| sum + worker.res(id) }
 ```
