@@ -2,8 +2,11 @@ The simplest way to configure and start DCell is with the following:
 
 ```ruby
 require 'dcell'
+require 'dcell/registries/redis_adapter'
 
-DCell.start
+registry = DCell::Registry::RedisAdapter.new :server => 'localhost'
+
+DCell.start :registry => registry
 ```
 
 This configures DCell with all the default options, however there are many
