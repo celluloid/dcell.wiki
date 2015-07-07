@@ -27,3 +27,8 @@ default is a local redis instance.
 To install a local copy of Redis on OS X with Homebrew, run:
 
     brew install redis
+
+To install a local copy of Redis on Linux, with either Mint or Ubuntu, run:
+
+    sudo apt-get install redis-server
+
