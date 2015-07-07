@@ -10,7 +10,11 @@ This configures DCell with all the default options, however there are many
 options you can override, e.g.:
 
 ```ruby
-DCell.start :id => "node42", :addr => "tcp://127.0.0.1:2042", :registry => registry
+DCell.start({
+  id: "node42",
+  addr: "tcp://127.0.0.1:2042",
+  registry: registry
+})
 ```
 
 DCell identifies each node with a unique node ID. If not given then its auto-generated.
